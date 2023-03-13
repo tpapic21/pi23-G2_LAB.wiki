@@ -6,7 +6,7 @@ Aplikacija bi bila povezana sa ISVU sustavom iz koje može dohvatiti sve student
   *  Evidencija bodova za svaki element praćenja kod svakog studenta, zajedno sa podacima nastavnika koji je unio bodove
   *  Popis studenata koji nisu ostvarili uvjete za potpis prije otvaranja roka za kontinuirano praćenje
   *  Prikaz detaljnih rezultata kontinuiranog praćenja za sve studente koji su ostvarili pravo na potpis
-  *  Uvoz studenata iz ISVU sustava
+  *  Skupni uvoz studenata iz ISVU sustava
   *  Mogućnost promjene/definiranja modela praćenja i bodovne skale
   *  Automatski prijedlog ocjene na temelju bodovne skale
   *  Generiranje potrebnih izvještaja
